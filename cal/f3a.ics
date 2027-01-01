@@ -1,0 +1,600 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-43
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:آخر يوم للتسجيل: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-43-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:آخر يوم للتسليم: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-2
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:يفتح مهرجان فنون العلا
+DESCRIPTION:مهرجان فنون العلا\n15 يناير إلى 6 فب
+ راير\nمؤكد من الجهة نفسها
+URL:https://www.experiencealula.com/en/whats-on/festivals/alula-arts-festi
+ val
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح مهرجان فنون العلا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح مهرجان فنون العلا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-2-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:آخر يوم في مهرجان فنون العلا
+DESCRIPTION:مهرجان فنون العلا\n15 يناير إلى 6 فب
+ راير\nمؤكد من الجهة نفسها
+URL:https://www.experiencealula.com/en/whats-on/festivals/alula-arts-festi
+ val
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في مهرجان فنون العلا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في مهرجان فنون العلا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-15
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:يفتح بينالي الشارقة للفن
+DESCRIPTION:بينالي الشارقة 17\n21 يناير إلى 13 يون
+ يو\nمجاني\nمؤكد من الجهة نفسها
+URL:https://www.sharjahart.org/en/sharjah-biennial/sb-17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح بينالي الشارقة للفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح بينالي الشارقة للفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-15-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:آخر يوم في بينالي الشارقة للفن
+DESCRIPTION:بينالي الشارقة 17\n21 يناير إلى 13 يون
+ يو\nمجاني\nمؤكد من الجهة نفسها
+URL:https://www.sharjahart.org/en/sharjah-biennial/sb-17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي الشارقة للفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي الشارقة للفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-3
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270126
+SUMMARY:مؤتمر فنون الحرمين
+DESCRIPTION:مؤتمر فنون الحرمين، جدة\n24 و25 يناي
+ ر\nينتظر التأكيد من الجهة
+URL:https://biennale.org.sa/en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:مؤتمر فنون الحرمين
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:مؤتمر فنون الحرمين
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-45
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:آخر يوم للتسجيل: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-45-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم للتسليم: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-44
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:آخر يوم: هاكاثون تصميم الألعاب
+DESCRIPTION:Global Game Jam، الرياض وجدة\n28 إلى 30 يناي
+ ر، في الرياض وجدة\nللكل، الرياض من 18 وفوق
+ ، وجدة من 15 وفوق\nمجاني\nمؤكد من الجهة نفس
+ ها
+URL:https://globalgamejam.org/jam-sites/2027/ggj-27-alfaisal-university
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: هاكاثون تصميم الألعاب
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: هاكاثون تصميم الألعاب
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: هاكاثون تصميم الألعاب
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-16
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:معرض آرت بازل قطر
+DESCRIPTION:آرت بازل قطر، الدوحة\n28 إلى 30 يناير
+ \n200 ريال قطري، وللطالب 170\nمؤكد من الجهة ن
+ فسها
+URL:https://www.artbasel.com/qatar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت بازل قطر
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت بازل قطر
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-17
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم في بينالي دوحة التصميم
+DESCRIPTION:بينالي دوحة التصميم\nشغال الحين، و
+ آخر يوم 31 يناير\nبتسجيل من موقعهم\nمؤكد م
+ ن الجهة نفسها
+URL:https://designdoha.org.qa/en/visit/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-4
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:معرض سيتي سكيب العقاري
+DESCRIPTION:سيتي سكيب العالمي، الرياض\n1 إلى 4 ف
+ براير\nمجاني لين 31 يناير، ثم 100 ريال\nينتظ
+ ر التأكيد من الجهة
+URL:https://cityscapeglobal.com/visit/tickets
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-19
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:لقاء مارس عن الفن
+DESCRIPTION:لقاء مارس، الشارقة\n19 إلى 21 مارس\nم
+ ؤكد من الجهة نفسها
+URL:https://www.sharjahart.org/en/press/details/sharjah-art-foundation-ann
+ ounces-sharjah-biennial-17-opening-week-highlights-and-march-meeting-2027
+ -dates
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:لقاء مارس عن الفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:لقاء مارس عن الفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-5
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:آخر يوم في معرض السفر والخرائط
+DESCRIPTION:معرض «على امتداد الطريق»، معهد مس
+ ك، الرياض\nشغال الحين، وآخر يوم 31 مارس\nم
+ جاني\nمؤكد من الجهة نفسها
+URL:https://miskartinstitute.org/en/exhibitions/along-the-way
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في معرض السفر والخرائط
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في معرض السفر والخرائط
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-20
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:منتدى عمارة الصحراء
+DESCRIPTION:Desert Architecture MENA Forum، دبي\n1 و2 أبريل\n52.
+ 5 دولار مع الضريبة\nمؤكد من الجهة نفسها
+URL:https://desertarchitectureforum.com/registration/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:منتدى عمارة الصحراء
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:منتدى عمارة الصحراء
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-21
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:معرض آرت دبي للفن
+DESCRIPTION:آرت دبي\n9 إلى 11 أبريل\nمؤكد من الجه
+ ة نفسها
+URL:https://www.artdubai.ae/visitor-information/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت دبي للفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت دبي للفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-22
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270422
+SUMMARY:أسبوع عمان للتصميم والبناء
+DESCRIPTION:أسبوع عمان للتصميم والبناء، مسقط\n
+ 18 إلى 21 أبريل\nمجاني\nمؤكد من الجهة نفسها
+URL:https://omandesignandbuildweek.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:أسبوع عمان للتصميم والبناء
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:أسبوع عمان للتصميم والبناء
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-6
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:معرض تصميم المدن والحدائق
+DESCRIPTION:Urban Design & Landscape Saudi Arabia مع Big 5، الريا
+ ض\n24 إلى 27 مايو\nمجاني للمختصين\nمؤكد من ا
+ لجهة نفسها
+URL:https://www.big5constructsaudi.com/urban-design-landscape-ksa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-7
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:آخر يوم للتسجيل: سينما سيارات في الر
+ ياض
+DESCRIPTION:ReDrive-In\nالتسجيل لين 28 مايو، والتسلي
+ م 1 يونيو\nللجميع، وفريق لين 4\nمن 50 دولار،
+  وتزيد كل ما زاد المسجلين\nمؤكد من الجهة 
+ نفسها
+URL:https://uni.xyz/competitions/redrive-in
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-7-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:آخر يوم للتسليم: سينما سيارات في الر
+ ياض
+DESCRIPTION:ReDrive-In\nالتسجيل لين 28 مايو، والتسلي
+ م 1 يونيو\nللجميع، وفريق لين 4\nمن 50 دولار،
+  وتزيد كل ما زاد المسجلين\nمؤكد من الجهة 
+ نفسها
+URL:https://uni.xyz/competitions/redrive-in
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: سينما سيارات في ا
+ لرياض
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: سينما سيارات في ا
+ لرياض
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-53
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:آخر يوم: جائزة خريجي العمارة
+DESCRIPTION:Aedas Architecture Graduate Award\nمفتوح، ويقفل 28 
+ أغسطس\nطلاب آخر سنة، وخريجين 2025 إلى 2027 من
+  جامعات السعودية\nمجاني\nمؤكد من الجهة نف
+ سها
+URL:https://aedasmegraduateawards.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-8
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270915
+SUMMARY:معرض التصميم الداخلي
+DESCRIPTION:INDEX Saudi Arabia، الرياض\n12 إلى 14 سبتمبر\n
+ مؤكد من الجهة نفسها
+URL:https://www.index-saudi.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض التصميم الداخلي
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض التصميم الداخلي
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-10
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:يفتح بينالي الفنون الإسلامية
+DESCRIPTION:بينالي الفنون الإسلامية، جدة\n1 نو
+ فمبر 2027 إلى 1 مارس 2028\nمؤكد من الجهة نفسها
+URL:https://biennale.org.sa/en/press-releases/the-diriyah-biennale-foundat
+ ion-announces-dates-and-expanded-ambition-for-the-islamic-arts-biennale-2
+ 027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح بينالي الفنون الإسلامية
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح بينالي الفنون الإسلامية
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-10-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:آخر يوم في بينالي الفنون الإسلامية
+DESCRIPTION:بينالي الفنون الإسلامية، جدة\n1 نو
+ فمبر 2027 إلى 1 مارس 2028\nمؤكد من الجهة نفسها
+URL:https://biennale.org.sa/en/press-releases/the-diriyah-biennale-foundat
+ ion-announces-dates-and-expanded-ambition-for-the-islamic-arts-biennale-2
+ 027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي الفنون الإسلامي
+ ة
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي الفنون الإسلامي
+ ة
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-11
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:سيتي سكيب، نسخة نوفمبر
+DESCRIPTION:سيتي سكيب العالمي، الرياض، نسخة ن
+ وفمبر\n15 إلى 18 نوفمبر\nينتظر التأكيد من ا
+ لجهة
+URL:https://cityscapeglobal.com/frequently-asked-questions
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-45
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:آخر يوم للتسجيل: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-45-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم للتسليم: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-6
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:معرض تصميم المدن والحدائق
+DESCRIPTION:Urban Design & Landscape Saudi Arabia مع Big 5، الريا
+ ض\n24 إلى 27 مايو\nمجاني للمختصين\nمؤكد من ا
+ لجهة نفسها
+URL:https://www.big5constructsaudi.com/urban-design-landscape-ksa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-7
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:آخر يوم للتسجيل: سينما سيارات في الر
+ ياض
+DESCRIPTION:ReDrive-In\nالتسجيل لين 28 مايو، والتسلي
+ م 1 يونيو\nللجميع، وفريق لين 4\nمن 50 دولار،
+  وتزيد كل ما زاد المسجلين\nمؤكد من الجهة 
+ نفسها
+URL:https://uni.xyz/competitions/redrive-in
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-7-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:آخر يوم للتسليم: سينما سيارات في الر
+ ياض
+DESCRIPTION:ReDrive-In\nالتسجيل لين 28 مايو، والتسلي
+ م 1 يونيو\nللجميع، وفريق لين 4\nمن 50 دولار،
+  وتزيد كل ما زاد المسجلين\nمؤكد من الجهة 
+ نفسها
+URL:https://uni.xyz/competitions/redrive-in
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: سينما سيارات في ا
+ لرياض
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: سينما سيارات في ا
+ لرياض
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-53
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:آخر يوم: جائزة خريجي العمارة
+DESCRIPTION:Aedas Architecture Graduate Award\nمفتوح، ويقفل 28 
+ أغسطس\nطلاب آخر سنة، وخريجين 2025 إلى 2027 من
+  جامعات السعودية\nمجاني\nمؤكد من الجهة نف
+ سها
+URL:https://aedasmegraduateawards.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-8
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270915
+SUMMARY:معرض التصميم الداخلي
+DESCRIPTION:INDEX Saudi Arabia، الرياض\n12 إلى 14 سبتمبر\n
+ مؤكد من الجهة نفسها
+URL:https://www.index-saudi.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض التصميم الداخلي
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض التصميم الداخلي
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

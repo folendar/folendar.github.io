@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-26
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:آخر يوم: جائزة iF لطلاب التصميم
+DESCRIPTION:iF Design Student Award\nيقفل 3 فبراير\nطلاب، 
+ وخريجين آخر سنتين\nمجاني\nينتظر التأكيد 
+ من الجهة
+URL:https://ifdesign.com/en/if-design-student-award
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة iF لطلاب التصميم
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة iF لطلاب التصميم
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة iF لطلاب التصميم
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-30
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:آخر يوم: جرافيك عن الحدود والمساحة
+DESCRIPTION:28th Chaumont Student Competition\nتقفل 9 مارس\nطلا
+ ب الجرافيك، وغيرهم يشارك مع فريق فيه طال
+ ب جرافيك\nما انذكرت رسوم\nمؤكد من الجهة ن
+ فسها
+URL:https://www.centrenationaldugraphisme.fr/en/events/28e-concours-etudia
+ nt
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جرافيك عن الحدود والمساحة
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جرافيك عن الحدود والمساحة
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جرافيك عن الحدود والمساحة
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-31
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:آخر يوم: تحديات من علامات تجارية
+DESCRIPTION:D&AD New Blood Awards\nالتقديم يفتح آخر يناي
+ ر، ويقفل 11 مارس (8 مساءً بتوقيت السعودية)\
+ nطلاب أي تخصص، وفريق لين 5\n15 باوند، أو مج
+ اني باستبيان\nمؤكد من الجهة نفسها
+URL:https://www.dandad.org/awards/new-blood-awards/briefs-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: تحديات من علامات تجارية
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: تحديات من علامات تجارية
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: تحديات من علامات تجارية
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-32
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:آخر يوم: جوائز الجرافيك للطلاب
+DESCRIPTION:Young Ones\nالأرخص لين 12 مارس، ويقفل 22 م
+ ارس\nطلاب، وخريجين بعد 18 مارس 2026\n55 دولار
+ ، ثم 65، ثم 75\nمؤكد من الجهة نفسها
+URL:https://youngones.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جوائز الجرافيك للطلاب
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جوائز الجرافيك للطلاب
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جوائز الجرافيك للطلاب
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-32-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:آخر يوم بسعر 55 دولار، وبعده يزيد: جوا
+ ئز الجرافيك للطلاب
+DESCRIPTION:Young Ones\nالأرخص لين 12 مارس، ويقفل 22 م
+ ارس\nطلاب، وخريجين بعد 18 مارس 2026\n55 دولار
+ ، ثم 65، ثم 75\nمؤكد من الجهة نفسها
+URL:https://youngones.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم بسعر 55 دولار، وبعده يزيد: ج
+ وائز الجرافيك للطلاب
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-37
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:آخر يوم للتسجيل: جائزة Red Dot للجرافيك
+DESCRIPTION:Red Dot Award: Brands & Communication Design\nيفتح 25 ين
+ اير، والأرخص لين 19 فبراير، ويقفل 14 مايو\n
+ للجميع، والطلاب لهم جائزة\n250 إلى 470 يورو
+ ، ولو فزت تدفع 2200 وفوق\nمؤكد من الجهة نفس
+ ها
+URL:https://www.red-dot.org/bcd/dates-fees
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-37-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:آخر يوم بسعر 250 يورو، وبعده يزيد: جائ
+ زة Red Dot للجرافيك
+DESCRIPTION:Red Dot Award: Brands & Communication Design\nيفتح 25 ين
+ اير، والأرخص لين 19 فبراير، ويقفل 14 مايو\n
+ للجميع، والطلاب لهم جائزة\n250 إلى 470 يورو
+ ، ولو فزت تدفع 2200 وفوق\nمؤكد من الجهة نفس
+ ها
+URL:https://www.red-dot.org/bcd/dates-fees
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم بسعر 250 يورو، وبعده يزيد: ج
+ ائزة Red Dot للجرافيك
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

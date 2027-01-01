@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-17
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم في بينالي دوحة التصميم
+DESCRIPTION:بينالي دوحة التصميم\nشغال الحين، و
+ آخر يوم 31 يناير\nبتسجيل من موقعهم\nمؤكد م
+ ن الجهة نفسها
+URL:https://designdoha.org.qa/en/visit/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-37
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:آخر يوم للتسجيل: جائزة Red Dot للجرافيك
+DESCRIPTION:Red Dot Award: Brands & Communication Design\nيفتح 25 ين
+ اير، والأرخص لين 19 فبراير، ويقفل 14 مايو\n
+ للجميع، والطلاب لهم جائزة\n250 إلى 470 يورو
+ ، ولو فزت تدفع 2200 وفوق\nمؤكد من الجهة نفس
+ ها
+URL:https://www.red-dot.org/bcd/dates-fees
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-37-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:آخر يوم بسعر 250 يورو، وبعده يزيد: جائ
+ زة Red Dot للجرافيك
+DESCRIPTION:Red Dot Award: Brands & Communication Design\nيفتح 25 ين
+ اير، والأرخص لين 19 فبراير، ويقفل 14 مايو\n
+ للجميع، والطلاب لهم جائزة\n250 إلى 470 يورو
+ ، ولو فزت تدفع 2200 وفوق\nمؤكد من الجهة نفس
+ ها
+URL:https://www.red-dot.org/bcd/dates-fees
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم بسعر 250 يورو، وبعده يزيد: ج
+ ائزة Red Dot للجرافيك
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

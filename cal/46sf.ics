@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-17
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم في بينالي دوحة التصميم
+DESCRIPTION:بينالي دوحة التصميم\nشغال الحين، و
+ آخر يوم 31 يناير\nبتسجيل من موقعهم\nمؤكد م
+ ن الجهة نفسها
+URL:https://designdoha.org.qa/en/visit/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-26
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:آخر يوم: جائزة iF لطلاب التصميم
+DESCRIPTION:iF Design Student Award\nيقفل 3 فبراير\nطلاب، 
+ وخريجين آخر سنتين\nمجاني\nينتظر التأكيد 
+ من الجهة
+URL:https://ifdesign.com/en/if-design-student-award
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة iF لطلاب التصميم
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة iF لطلاب التصميم
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة iF لطلاب التصميم
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

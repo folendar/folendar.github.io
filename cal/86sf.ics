@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-15
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:يفتح بينالي الشارقة للفن
+DESCRIPTION:بينالي الشارقة 17\n21 يناير إلى 13 يون
+ يو\nمجاني\nمؤكد من الجهة نفسها
+URL:https://www.sharjahart.org/en/sharjah-biennial/sb-17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح بينالي الشارقة للفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:يفتح بينالي الشارقة للفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-15-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:آخر يوم في بينالي الشارقة للفن
+DESCRIPTION:بينالي الشارقة 17\n21 يناير إلى 13 يون
+ يو\nمجاني\nمؤكد من الجهة نفسها
+URL:https://www.sharjahart.org/en/sharjah-biennial/sb-17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي الشارقة للفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي الشارقة للفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-16
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:معرض آرت بازل قطر
+DESCRIPTION:آرت بازل قطر، الدوحة\n28 إلى 30 يناير
+ \n200 ريال قطري، وللطالب 170\nمؤكد من الجهة ن
+ فسها
+URL:https://www.artbasel.com/qatar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت بازل قطر
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت بازل قطر
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-17
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم في بينالي دوحة التصميم
+DESCRIPTION:بينالي دوحة التصميم\nشغال الحين، و
+ آخر يوم 31 يناير\nبتسجيل من موقعهم\nمؤكد م
+ ن الجهة نفسها
+URL:https://designdoha.org.qa/en/visit/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم في بينالي دوحة التصميم
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-33
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:آخر يوم للتسجيل: تركيب أخضر في مدينة 
+ ريغا
+DESCRIPTION:Riga Design Installation\nالتسجيل لين 16 مارس، 
+ والتسليم 16 أبريل\nللجميع، وفريق لين 4\nمج
+ اني\nمؤكد من الجهة نفسها
+URL:https://www.non-a.com/riga-design-installation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-33-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:آخر يوم للتسليم: تركيب أخضر في مدينة 
+ ريغا
+DESCRIPTION:Riga Design Installation\nالتسجيل لين 16 مارس، 
+ والتسليم 16 أبريل\nللجميع، وفريق لين 4\nمج
+ اني\nمؤكد من الجهة نفسها
+URL:https://www.non-a.com/riga-design-installation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-19
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:لقاء مارس عن الفن
+DESCRIPTION:لقاء مارس، الشارقة\n19 إلى 21 مارس\nم
+ ؤكد من الجهة نفسها
+URL:https://www.sharjahart.org/en/press/details/sharjah-art-foundation-ann
+ ounces-sharjah-biennial-17-opening-week-highlights-and-march-meeting-2027
+ -dates
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:لقاء مارس عن الفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:لقاء مارس عن الفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-21
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:معرض آرت دبي للفن
+DESCRIPTION:آرت دبي\n9 إلى 11 أبريل\nمؤكد من الجه
+ ة نفسها
+URL:https://www.artdubai.ae/visitor-information/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت دبي للفن
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض آرت دبي للفن
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

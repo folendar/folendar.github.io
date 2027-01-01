@@ -1,0 +1,177 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-43
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:آخر يوم للتسجيل: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-43-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:آخر يوم للتسليم: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-45
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:آخر يوم للتسجيل: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-45-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم للتسليم: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-4
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:معرض سيتي سكيب العقاري
+DESCRIPTION:سيتي سكيب العالمي، الرياض\n1 إلى 4 ف
+ براير\nمجاني لين 31 يناير، ثم 100 ريال\nينتظ
+ ر التأكيد من الجهة
+URL:https://cityscapeglobal.com/visit/tickets
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-6
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:معرض تصميم المدن والحدائق
+DESCRIPTION:Urban Design & Landscape Saudi Arabia مع Big 5، الريا
+ ض\n24 إلى 27 مايو\nمجاني للمختصين\nمؤكد من ا
+ لجهة نفسها
+URL:https://www.big5constructsaudi.com/urban-design-landscape-ksa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-11
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:سيتي سكيب، نسخة نوفمبر
+DESCRIPTION:سيتي سكيب العالمي، الرياض، نسخة ن
+ وفمبر\n15 إلى 18 نوفمبر\nينتظر التأكيد من ا
+ لجهة
+URL:https://cityscapeglobal.com/frequently-asked-questions
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

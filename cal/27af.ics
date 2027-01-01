@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-43
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:آخر يوم للتسجيل: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-43-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:آخر يوم للتسليم: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-4
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:معرض سيتي سكيب العقاري
+DESCRIPTION:سيتي سكيب العالمي، الرياض\n1 إلى 4 ف
+ براير\nمجاني لين 31 يناير، ثم 100 ريال\nينتظ
+ ر التأكيد من الجهة
+URL:https://cityscapeglobal.com/visit/tickets
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-27
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:آخر يوم: عمارة على مقياس الإنسان
+DESCRIPTION:ArchConcept\nيقفل 10 فبراير\nطلاب ومحترفي
+ ن، والموقع في أي مكان\nمجاني\nمؤكد من الج
+ هة نفسها
+URL:https://www.spbgasu.ru/en/university/faculties-and-departments/archcon
+ cept-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: عمارة على مقياس الإنسان
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: عمارة على مقياس الإنسان
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: عمارة على مقياس الإنسان
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-33
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:آخر يوم للتسجيل: تركيب أخضر في مدينة 
+ ريغا
+DESCRIPTION:Riga Design Installation\nالتسجيل لين 16 مارس، 
+ والتسليم 16 أبريل\nللجميع، وفريق لين 4\nمج
+ اني\nمؤكد من الجهة نفسها
+URL:https://www.non-a.com/riga-design-installation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-33-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:آخر يوم للتسليم: تركيب أخضر في مدينة 
+ ريغا
+DESCRIPTION:Riga Design Installation\nالتسجيل لين 16 مارس، 
+ والتسليم 16 أبريل\nللجميع، وفريق لين 4\nمج
+ اني\nمؤكد من الجهة نفسها
+URL:https://www.non-a.com/riga-design-installation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-20
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:منتدى عمارة الصحراء
+DESCRIPTION:Desert Architecture MENA Forum، دبي\n1 و2 أبريل\n52.
+ 5 دولار مع الضريبة\nمؤكد من الجهة نفسها
+URL:https://desertarchitectureforum.com/registration/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:منتدى عمارة الصحراء
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:منتدى عمارة الصحراء
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-6
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:معرض تصميم المدن والحدائق
+DESCRIPTION:Urban Design & Landscape Saudi Arabia مع Big 5، الريا
+ ض\n24 إلى 27 مايو\nمجاني للمختصين\nمؤكد من ا
+ لجهة نفسها
+URL:https://www.big5constructsaudi.com/urban-design-landscape-ksa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-40
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:آخر يوم للتسجيل: جائزة أفضل بورتفولي
+ و
+DESCRIPTION:UNI Portfolio Awards (UPA '27)\nالتسجيل لين 14 يو
+ ليو، والتسليم 15 يوليو\nطلاب ومحترفين من 
+ أي بلد\nمجاني\nمؤكد من الجهة نفسها
+URL:https://uni.xyz/competitions/upa-27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-40-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:آخر يوم للتسليم: جائزة أفضل بورتفولي
+ و
+DESCRIPTION:UNI Portfolio Awards (UPA '27)\nالتسجيل لين 14 يو
+ ليو، والتسليم 15 يوليو\nطلاب ومحترفين من 
+ أي بلد\nمجاني\nمؤكد من الجهة نفسها
+URL:https://uni.xyz/competitions/upa-27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-11
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:سيتي سكيب، نسخة نوفمبر
+DESCRIPTION:سيتي سكيب العالمي، الرياض، نسخة ن
+ وفمبر\n15 إلى 18 نوفمبر\nينتظر التأكيد من ا
+ لجهة
+URL:https://cityscapeglobal.com/frequently-asked-questions
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

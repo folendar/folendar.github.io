@@ -1,0 +1,747 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folendar//2027//AR
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALNAME:Folendar
+BEGIN:VEVENT
+UID:taqweem-2027-43
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:آخر يوم للتسجيل: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-43-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:آخر يوم للتسليم: رؤية ثون
+DESCRIPTION:رؤية ثون، منتدى الطائف للذكاء الا
+ صطناعي\nالتسجيل لين 3 يناير، والهاكاثون 2
+ 4 إلى 26 يناير\nطلاب وخريجين ومختصين من أي 
+ تخصص\nمجاني\nمؤكد من الجهة نفسها
+URL:https://taif26.mirrorai.sa/visionthon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: رؤية ثون
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-45
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:آخر يوم للتسجيل: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-45-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر يوم للتسليم: جناح في صحراء العلا
+DESCRIPTION:Desert Oasis Pavilion، من ArchiCurate\nالتسجيل لي
+ ن 26 يناير، والتسليم 31 يناير\nطلاب ومحترف
+ ين من أي بلد\n45 دولار، وللطالب أقل بالثلث
+ \nينتظر التأكيد من الجهة
+URL:https://www.aetwork.com/competitions/desert-oasis-pavilion-alula-saudi
+ -arabia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح في صحراء الع
+ لا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-44
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:آخر يوم: هاكاثون تصميم الألعاب
+DESCRIPTION:Global Game Jam، الرياض وجدة\n28 إلى 30 يناي
+ ر، في الرياض وجدة\nللكل، الرياض من 18 وفوق
+ ، وجدة من 15 وفوق\nمجاني\nمؤكد من الجهة نفس
+ ها
+URL:https://globalgamejam.org/jam-sites/2027/ggj-27-alfaisal-university
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: هاكاثون تصميم الألعاب
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: هاكاثون تصميم الألعاب
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: هاكاثون تصميم الألعاب
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-4
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:معرض سيتي سكيب العقاري
+DESCRIPTION:سيتي سكيب العالمي، الرياض\n1 إلى 4 ف
+ براير\nمجاني لين 31 يناير، ثم 100 ريال\nينتظ
+ ر التأكيد من الجهة
+URL:https://cityscapeglobal.com/visit/tickets
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض سيتي سكيب العقاري
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-27
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:آخر يوم: عمارة على مقياس الإنسان
+DESCRIPTION:ArchConcept\nيقفل 10 فبراير\nطلاب ومحترفي
+ ن، والموقع في أي مكان\nمجاني\nمؤكد من الج
+ هة نفسها
+URL:https://www.spbgasu.ru/en/university/faculties-and-departments/archcon
+ cept-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: عمارة على مقياس الإنسان
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: عمارة على مقياس الإنسان
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: عمارة على مقياس الإنسان
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-28
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:آخر يوم للتسجيل: ناطحة سحاب من خيالك
+DESCRIPTION:eVolo Skyscraper Competition\nالتسجيل لين 23 فبر
+ اير، والتسليم 9 مارس\nللجميع\n175 دولار\nمؤ
+ كد من الجهة نفسها
+URL:https://www.evolo.us/registration-2027-skyscraper-competition/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: ناطحة سحاب من خيا
+ لك
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: ناطحة سحاب من خيا
+ لك
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: ناطحة سحاب من خيا
+ لك
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-28-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:آخر يوم للتسليم: ناطحة سحاب من خيالك
+DESCRIPTION:eVolo Skyscraper Competition\nالتسجيل لين 23 فبر
+ اير، والتسليم 9 مارس\nللجميع\n175 دولار\nمؤ
+ كد من الجهة نفسها
+URL:https://www.evolo.us/registration-2027-skyscraper-competition/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: ناطحة سحاب من خيا
+ لك
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: ناطحة سحاب من خيا
+ لك
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-33
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:آخر يوم للتسجيل: تركيب أخضر في مدينة 
+ ريغا
+DESCRIPTION:Riga Design Installation\nالتسجيل لين 16 مارس، 
+ والتسليم 16 أبريل\nللجميع، وفريق لين 4\nمج
+ اني\nمؤكد من الجهة نفسها
+URL:https://www.non-a.com/riga-design-installation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-33-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:آخر يوم للتسليم: تركيب أخضر في مدينة 
+ ريغا
+DESCRIPTION:Riga Design Installation\nالتسجيل لين 16 مارس، 
+ والتسليم 16 أبريل\nللجميع، وفريق لين 4\nمج
+ اني\nمؤكد من الجهة نفسها
+URL:https://www.non-a.com/riga-design-installation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: تركيب أخضر في مدي
+ نة ريغا
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-37
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:آخر يوم للتسجيل: جائزة Red Dot للجرافيك
+DESCRIPTION:Red Dot Award: Brands & Communication Design\nيفتح 25 ين
+ اير، والأرخص لين 19 فبراير، ويقفل 14 مايو\n
+ للجميع، والطلاب لهم جائزة\n250 إلى 470 يورو
+ ، ولو فزت تدفع 2200 وفوق\nمؤكد من الجهة نفس
+ ها
+URL:https://www.red-dot.org/bcd/dates-fees
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة Red Dot للجراف
+ يك
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-37-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:آخر يوم بسعر 250 يورو، وبعده يزيد: جائ
+ زة Red Dot للجرافيك
+DESCRIPTION:Red Dot Award: Brands & Communication Design\nيفتح 25 ين
+ اير، والأرخص لين 19 فبراير، ويقفل 14 مايو\n
+ للجميع، والطلاب لهم جائزة\n250 إلى 470 يورو
+ ، ولو فزت تدفع 2200 وفوق\nمؤكد من الجهة نفس
+ ها
+URL:https://www.red-dot.org/bcd/dates-fees
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم بسعر 250 يورو، وبعده يزيد: ج
+ ائزة Red Dot للجرافيك
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-6
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:معرض تصميم المدن والحدائق
+DESCRIPTION:Urban Design & Landscape Saudi Arabia مع Big 5، الريا
+ ض\n24 إلى 27 مايو\nمجاني للمختصين\nمؤكد من ا
+ لجهة نفسها
+URL:https://www.big5constructsaudi.com/urban-design-landscape-ksa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض تصميم المدن والحدائق
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-7
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:آخر يوم للتسجيل: سينما سيارات في الر
+ ياض
+DESCRIPTION:ReDrive-In\nالتسجيل لين 28 مايو، والتسلي
+ م 1 يونيو\nللجميع، وفريق لين 4\nمن 50 دولار،
+  وتزيد كل ما زاد المسجلين\nمؤكد من الجهة 
+ نفسها
+URL:https://uni.xyz/competitions/redrive-in
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: سينما سيارات في ا
+ لرياض
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-7-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:آخر يوم للتسليم: سينما سيارات في الر
+ ياض
+DESCRIPTION:ReDrive-In\nالتسجيل لين 28 مايو، والتسلي
+ م 1 يونيو\nللجميع، وفريق لين 4\nمن 50 دولار،
+  وتزيد كل ما زاد المسجلين\nمؤكد من الجهة 
+ نفسها
+URL:https://uni.xyz/competitions/redrive-in
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: سينما سيارات في ا
+ لرياض
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: سينما سيارات في ا
+ لرياض
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-38
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:آخر يوم للتسجيل: بيت 25 متر لزوجين
+DESCRIPTION:Microhome 2027\nالتسجيل لين 16 يونيو، والت
+ سليم 21 يوليو\nللجميع، من 18 وفوق\nللطالب م
+ ن 90 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/microhome2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: بيت 25 متر لزوجين
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: بيت 25 متر لزوجين
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: بيت 25 متر لزوجين
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-38-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:آخر يوم للتسليم: بيت 25 متر لزوجين
+DESCRIPTION:Microhome 2027\nالتسجيل لين 16 يونيو، والت
+ سليم 21 يوليو\nللجميع، من 18 وفوق\nللطالب م
+ ن 90 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/microhome2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: بيت 25 متر لزوجين
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: بيت 25 متر لزوجين
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-38-2
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:آخر يوم بسعر 90 يورو، وبعده يزيد: بيت 2
+ 5 متر لزوجين
+DESCRIPTION:Microhome 2027\nالتسجيل لين 16 يونيو، والت
+ سليم 21 يوليو\nللجميع، من 18 وفوق\nللطالب م
+ ن 90 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/microhome2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم بسعر 90 يورو، وبعده يزيد: بي
+ ت 25 متر لزوجين
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-39
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:آخر يوم للتسجيل: جناح يحكي قصة بلد
+DESCRIPTION:Pavilion Atlas 2027\nالتسجيل لين 17 يونيو، و
+ التسليم 19 يوليو\nللجميع، من 18 وفوق\nللطال
+ ب من 90 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/pavilionatlas2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح يحكي قصة بلد
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح يحكي قصة بلد
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جناح يحكي قصة بلد
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-39-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:آخر يوم للتسليم: جناح يحكي قصة بلد
+DESCRIPTION:Pavilion Atlas 2027\nالتسجيل لين 17 يونيو، و
+ التسليم 19 يوليو\nللجميع، من 18 وفوق\nللطال
+ ب من 90 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/pavilionatlas2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح يحكي قصة بلد
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جناح يحكي قصة بلد
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-39-2
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:آخر يوم بسعر 90 يورو، وبعده يزيد: جناح
+  يحكي قصة بلد
+DESCRIPTION:Pavilion Atlas 2027\nالتسجيل لين 17 يونيو، و
+ التسليم 19 يوليو\nللجميع، من 18 وفوق\nللطال
+ ب من 90 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/pavilionatlas2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم بسعر 90 يورو، وبعده يزيد: جن
+ اح يحكي قصة بلد
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-40
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:آخر يوم للتسجيل: جائزة أفضل بورتفولي
+ و
+DESCRIPTION:UNI Portfolio Awards (UPA '27)\nالتسجيل لين 14 يو
+ ليو، والتسليم 15 يوليو\nطلاب ومحترفين من 
+ أي بلد\nمجاني\nمؤكد من الجهة نفسها
+URL:https://uni.xyz/competitions/upa-27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-40-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:آخر يوم للتسليم: جائزة أفضل بورتفولي
+ و
+DESCRIPTION:UNI Portfolio Awards (UPA '27)\nالتسجيل لين 14 يو
+ ليو، والتسليم 15 يوليو\nطلاب ومحترفين من 
+ أي بلد\nمجاني\nمؤكد من الجهة نفسها
+URL:https://uni.xyz/competitions/upa-27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جائزة أفضل بورتفو
+ ليو
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-53
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:آخر يوم: جائزة خريجي العمارة
+DESCRIPTION:Aedas Architecture Graduate Award\nمفتوح، ويقفل 28 
+ أغسطس\nطلاب آخر سنة، وخريجين 2025 إلى 2027 من
+  جامعات السعودية\nمجاني\nمؤكد من الجهة نف
+ سها
+URL:https://aedasmegraduateawards.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم: جائزة خريجي العمارة
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-8
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270915
+SUMMARY:معرض التصميم الداخلي
+DESCRIPTION:INDEX Saudi Arabia، الرياض\n12 إلى 14 سبتمبر\n
+ مؤكد من الجهة نفسها
+URL:https://www.index-saudi.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض التصميم الداخلي
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:معرض التصميم الداخلي
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-41
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:آخر يوم للتسجيل: جائزة لمشاريع ما ان
+ بنت
+DESCRIPTION:Buildner's Unbuilt Award 2027\nالتسجيل لين 15 سبت
+ مبر، والتسليم 18 أكتوبر\nللجميع، من 18 وفو
+ ق\nللطالب من 65 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/unbuilt2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة لمشاريع ما 
+ انبنت
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة لمشاريع ما 
+ انبنت
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسجيل: جائزة لمشاريع ما 
+ انبنت
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-41-1
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:آخر يوم للتسليم: جائزة لمشاريع ما ان
+ بنت
+DESCRIPTION:Buildner's Unbuilt Award 2027\nالتسجيل لين 15 سبت
+ مبر، والتسليم 18 أكتوبر\nللجميع، من 18 وفو
+ ق\nللطالب من 65 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/unbuilt2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جائزة لمشاريع ما 
+ انبنت
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم للتسليم: جائزة لمشاريع ما 
+ انبنت
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-41-2
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:آخر يوم بسعر 65 يورو، وبعده يزيد: جائز
+ ة لمشاريع ما انبنت
+DESCRIPTION:Buildner's Unbuilt Award 2027\nالتسجيل لين 15 سبت
+ مبر، والتسليم 18 أكتوبر\nللجميع، من 18 وفو
+ ق\nللطالب من 65 يورو\nمؤكد من الجهة نفسها
+URL:https://architecturecompetitions.com/unbuilt2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:آخر يوم بسعر 65 يورو، وبعده يزيد: جا
+ ئزة لمشاريع ما انبنت
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taqweem-2027-11
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:سيتي سكيب، نسخة نوفمبر
+DESCRIPTION:سيتي سكيب العالمي، الرياض، نسخة ن
+ وفمبر\n15 إلى 18 نوفمبر\nينتظر التأكيد من ا
+ لجهة
+URL:https://cityscapeglobal.com/frequently-asked-questions
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:سيتي سكيب، نسخة نوفمبر
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
