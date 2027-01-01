@@ -339,6 +339,18 @@ body:has(.v[data-s=start]) #rate,body[data-d=z] #rate,body:has(.tip_.dn_.in) #ra
 .qn_.in{opacity:1;transform:none;transition-duration:.15s}.qn_.now{transition-duration:0s}.qn_ span{text-wrap:balance}.qn_ kbd{flex:none;min-width:2.2rem;margin-inline-end:-.5rem;padding:0 .6rem;border-radius:.6rem;background:color-mix(in srgb,var(--on) 16%,#0000);font:500 1.45rem/2.3rem Inter,P,sans-serif;translate:0 .15rem}
 .qn_[data-t=light]{--ink:#1c1a18;--on:#fdfcfa}[data-d=b] .qn_{border-radius:.5rem}
 
+/* ---- the line of who made it, and its card ---- */
+.penl_{display:inline-flex;align-items:center;gap:.5em;font:400 max(1.2rem,11px)/1 P;color:var(--dim);white-space:nowrap;transition:color .16s,transform .16s cubic-bezier(.23,1,.32,1)}.penl_:active{transform:scale(.97)}.penl_ svg{height:1.75em;width:auto;translate:0 .1em}
+#pen{--ink:#f4f1ec;--dim:#aaa6a0;position:fixed;left:1.4rem;bottom:0;z-index:54;height:max(3.3rem,27px);pointer-events:auto}#pen::after{content:"";position:absolute;inset:-.6rem -1rem 0}#pen[data-t=light]{--ink:#1c1a18;--dim:#625e58}
+@media (hover:hover){.penl_:hover{color:var(--ink)}}
+[data-d=b] #pen{--ink:#17151a;--dim:#17151ac4}[data-d=c] #pen{--ink:#fff;--dim:#ffffffd9;text-shadow:0 0 .5rem #000c}[data-d=c] #pen svg{filter:drop-shadow(0 0 .25rem #000a)}
+body:has(.v[data-s=start]) #pen,body[data-d=z] #pen,body:has(.tip_.dn_.in) #pen{opacity:0;visibility:hidden}
+.penc_{padding:.4rem 1rem 1.4rem}.penc_ i{display:block;height:max(10rem,76px);aspect-ratio:2099/844;background:url(img/pen-k.webp) 100% 50%/contain no-repeat}:is(.pop[data-t=dark],[data-d=c] .pop) .penc_ i{background-image:url(img/pen-w.webp)}.penc_ p{padding-top:1.1rem;color:var(--dim);font-size:1.8rem;line-height:1.5}
+.ol .pens_{width:100%;display:flex;align-items:center;text-align:right;gap:1.4rem;min-height:5.4rem;padding:.6rem 1rem .9rem;cursor:default}.ol .pens_ :is(svg,b){opacity:.6}.ph .ol .pens_{min-height:6rem;padding:.8rem 1rem 1.1rem}
+.ph .penl_{display:flex;width:max-content;height:4.4rem;margin:1.2rem auto 0;font-size:1.2rem;padding:0 1.2rem}
+/* the album: the line sits on its last band */
+.ph .hn_[data-d=b] .fold>.penl_{position:relative;width:max-content;margin:calc(-1*(var(--bot) + 12.6rem)) auto calc(var(--bot) + 8.2rem);flex:none;color:#17151ac4}
+
 /* «نور» on a telephone. html.ph: one rem is ten points, and nothing you press is smaller than 44 of them */
 .ph{--wall:#262626;--top:env(safe-area-inset-top,0px);--bot:env(safe-area-inset-bottom,0px);--sl:max(1.6rem,env(safe-area-inset-left,0px));--sr:max(1.6rem,env(safe-area-inset-right,0px));--out:cubic-bezier(.23,1,.32,1);background:var(--wall);-webkit-text-size-adjust:100%}
 .ph body{background:var(--wall);font-size:1.6rem;touch-action:manipulation}.ph #gl,.ph #rate{display:none}
@@ -540,7 +552,7 @@ body:has(.sheet,.look,.slip,.tip_) .pin_,body:not(:has(.v[data-s=now])) .pin_{op
 .mp_.near{color:#b3b3ff;background:#17151a}.mp_.near .pt_{background:#a9a9ff}.mp_.near img{filter:invert(1)}.mp_.near .pt_::after{content:"";position:absolute;inset:0;background:#17151a;mix-blend-mode:lighten}.mp_.near em{color:#fff}.mp_.near s{opacity:.36}.mp_.near .e{opacity:1;background:#fff}
 .mp_.mid{color:#4a1f63;background:#ece7f5}.mp_.mid .pt_{background:#7b3ea4}.mp_.mid img{mix-blend-mode:screen}.mp_.mid .pt_::after{content:"";position:absolute;inset:0;background:#ece7f5;mix-blend-mode:multiply}.mp_.no{opacity:.7}.hn_[data-d=b] .all .ou_{font-size:1.45rem;color:var(--ink)}
 /* the album: a colour for each field, one in front of the other */
-.hn_[data-d=b] .fold{padding:0;display:flex;flex-direction:column}.hn_[data-d=b] .fold>*{max-width:none;width:100%}.bd_b{position:relative;flex:1 0 auto;min-height:14.4rem;padding:1.6rem var(--sr) 1.8rem var(--sl);display:grid;grid-template-columns:minmax(0,1fr) repeat(3,7.5rem);align-items:center;gap:.9rem;background:var(--c);color:#17151a;box-shadow:0 -.3rem 1.6rem #17151a2e}.bd_b:first-child{padding-top:calc(var(--top) + 6.4rem);box-shadow:none}.bd_b:last-child{padding-bottom:calc(var(--bot) + 9.4rem)}
+.hn_[data-d=b] .fold{padding:0;display:flex;flex-direction:column}.hn_[data-d=b] .fold>*{max-width:none;width:100%}.bd_b{position:relative;flex:1 0 auto;min-height:14.4rem;padding:1.6rem var(--sr) 1.8rem var(--sl);display:grid;grid-template-columns:minmax(0,1fr) repeat(3,7.5rem);align-items:center;gap:.9rem;background:var(--c);color:#17151a;box-shadow:0 -.3rem 1.6rem #17151a2e}.bd_b:first-child{padding-top:calc(var(--top) + 6.4rem);box-shadow:none}.bd_b:last-of-type{padding-bottom:calc(var(--bot) + 12.8rem)}
 .lb_b{text-align:right;min-height:8rem}.lb_b b{display:block;font:900 2.3rem/1.3 PT;text-wrap:balance}.lb_b small{font-size:1.4rem;opacity:.82}.mr_b{aspect-ratio:1/1.222;background:#17151a26;font-weight:700;font-size:2rem;color:#17151a}.hn_[data-d=b] .fold+*{z-index:5}.hn_[data-d=b][data-s=fold] .hb_::before{background:linear-gradient(var(--wall) 62%,#0000)}
 /* a field open, and my list */
 .al_{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem 1.2rem;padding-top:.6rem}.al_>button,.al_>div>button:first-child{display:block;width:100%;text-align:right;transition:transform .16s var(--out)}.al_ button>small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:.7rem;padding:0 .2rem;font-size:1.4rem;line-height:1.35;font-weight:500;color:var(--ink);text-wrap:balance}.hn_[data-d=b] h3{color:var(--ink)}
