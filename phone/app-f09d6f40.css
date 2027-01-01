@@ -366,7 +366,7 @@ body:has(.v[data-s=start]) #rate,body[data-d=z] #rate,body:has(.tip_.dn_.in) #ra
 .rl_ button{position:relative;width:4.4rem;height:4.4rem;display:grid;place-items:center;border-radius:1.5rem}.rl_ .tl{width:3.8rem;height:3.8rem;border-radius:1.3rem;font-size:2.1rem;transition:scale .3s cubic-bezier(.3,1.4,.4,1),box-shadow .2s}.rl_ [aria-pressed=true] .tl{scale:1.1;box-shadow:0 0 0 .2rem var(--wall),0 0 0 .4rem var(--l3),0 0 2rem color-mix(in srgb,var(--l2) 60%,#0000)}
 /* the lamp that holds the date */
 .at_{margin-top:1.6rem!important}.lc_{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:31rem;color:#fff;--ink:#fff;--inv:#1a1009;--dim:#ffffffb8;--line:#ffffff4d;padding:2.2rem 2.2rem 1.8rem;border-radius:4rem;background:var(--l0,#1a0a08);box-shadow:0 1.6rem 5rem color-mix(in srgb,var(--l2) calc(var(--h)*40%),#0000),0 .2rem 1.6rem color-mix(in srgb,var(--l3) calc(var(--h)*30%),#0000)}
-.gl_{position:absolute;inset:0;z-index:-1;border-radius:inherit;background:url(img/a-soft.png) 0 0/20rem,var(--art) 0 0/100% 100%;background-blend-mode:overlay;box-shadow:inset 0 0 0 1px #ffffff1a}
+.gl_{position:absolute;inset:0;z-index:-1;border-radius:inherit;background:url(img/a-grain.png) 0 0/20rem,var(--art) 0 0/100% 100%;box-shadow:inset 0 0 0 1px #ffffff1a}
 .lc_ .bg_{position:absolute;left:2rem;top:2rem;width:5.8rem;height:5.8rem;border-radius:50% 50% 50% 22%;font-size:3rem}.lc_ .bg_.sq_{border-radius:2rem}.lc_ :is(header,.w1){padding-left:6.4rem}
 .lc_ header small{display:block;font-size:1.45rem;color:var(--dim)}.lc_ h2{font-size:calc(3.3rem*var(--f,1));text-wrap:balance;padding-bottom:.2rem}.lc_ .ln_{font-size:1.55rem;line-height:1.5}
 .lc_ .w1{margin-top:.5rem;font-size:1.6rem;line-height:1.65;text-wrap:balance}.lc_ dl{display:grid;gap:.3rem;margin-top:1rem;font-size:1.5rem;line-height:1.5}.lc_ dl div{display:flex;gap:1.2rem}.lc_ dt{flex:none;color:var(--dim)}
@@ -425,7 +425,7 @@ body:has(.v[data-s=start]) #rate,body[data-d=z] #rate,body:has(.tip_.dn_.in) #ra
 .ph .rate .two{left:0;right:0;top:calc(var(--top) + 3rem);bottom:0;translate:none;width:auto;max-width:60rem;overflow:auto;pointer-events:auto;margin:0 auto;display:block;border-radius:var(--r) var(--r) 0 0;background:linear-gradient(var(--bg),var(--bg)),var(--bg);-webkit-backdrop-filter:blur(2.4rem);backdrop-filter:blur(2.4rem)}.ph .rate:not(.got) .more_,.ph .rate:not(.done) .ty,.ph .rate.done .sh:not(.ty){display:none}.ph .rate .sh{display:block;top:0;max-width:none;background:none;box-shadow:none;border-radius:0;padding:2rem 1.6rem 1.2rem}.ph .rate .sh+.sh{padding-bottom:calc(var(--bot) + 1.8rem)}.ph .rate h2{font-size:2.9rem}.ph .sc5{gap:.6rem}.ph .sc5 button{font-size:1.4rem;line-height:1.35}
 /* no ring around the first line of a sheet: a finger opened it, not a keyboard */
 .ph .look :is(button,a):focus-visible{outline:none}.ph .look:has(:focus-visible) :is(button,a):focus-visible{box-shadow:none}
-.hn_[data-d=a][data-t=dark] :is(.mh_,.my_ li)[data-h]{background:url(img/a-soft.png) 0 0/20rem,var(--art) 0 0/100% 100%;background-blend-mode:overlay;box-shadow:inset 0 0 0 1px #ffffff17}.hn_[data-t=dark] .mh_.at{box-shadow:0 0 0 .22rem var(--wall),0 0 0 .44rem var(--l3),0 0 3rem color-mix(in srgb,var(--l2) 46%,#0000)}
+.hn_[data-d=a][data-t=dark] :is(.mh_,.my_ li)[data-h]{background:url(img/a-grain.png) 0 0/20rem,var(--art) 0 0/100% 100%;box-shadow:inset 0 0 0 1px #ffffff17}.hn_[data-t=dark] .mh_.at{box-shadow:0 0 0 .22rem var(--wall),0 0 0 .44rem var(--l3),0 0 3rem color-mix(in srgb,var(--l2) 46%,#0000)}
 /* ---- the light side, as it is on the computer: white lamps, ink on them, and the warmth coming up from below. Only what is small and nearest stays dark ---- */
 .hn_[data-t=light]{background:radial-gradient(120% 60rem at 50% 12rem,#fffefbd9,#fff0 74%),linear-gradient(#0000 55%,#1c1a180d) var(--wall)}.hn_[data-t=light]::before{opacity:.13}
 .hn_[data-t=light] :is(.lc_,.mh_,.my_ li,.fo_ .tl,.rl_ .tl,.op_ .tl,.d i){--w0:#fff;--w1:#f1eeea;--glow:color-mix(in srgb,var(--l2) min(100%,var(--h)*150%),var(--w1))}
@@ -460,6 +460,17 @@ body:has(.v[data-s=start]) #rate,body[data-d=z] #rate,body:has(.tip_.dn_.in) #ra
 .stp_{list-style:none;margin:0;padding:.4rem 1rem 1.6rem;display:grid;gap:1.2rem}.stp_ li{display:flex;align-items:center;gap:1.4rem;font-size:1.65rem;line-height:1.45}.stp_ i{flex:none;width:6.4rem;display:grid;place-items:center;font-style:normal}.stp_ .fi_{height:3.2rem;border-radius:9rem;background:#fff;color:#111;font:500 1.5rem/1 system-ui,sans-serif;box-shadow:0 .1rem .6rem #0003}.stp_ .dn2_::before{content:"";grid-area:1/1;width:3.8rem;height:3.8rem;border-radius:50%;background:#ff3b30}.stp_ .dn2_ svg{grid-area:1/1;position:relative;width:2.2rem;height:2.2rem;color:#fff;stroke-width:2.4}.stp_ .mo2_ svg{width:2.8rem;height:2.8rem}
 .ph .pop .stp_+.ol li:first-child button{justify-content:center;border-radius:1.8rem;background:var(--ink);color:var(--inv,var(--on,#111));text-align:center}.ph .pop .stp_+.ol li:first-child button small{color:inherit;opacity:.72}
 .ph .pop .stp_+.ol li:first-child button svg{display:none}
+/* keep it on the phone: a quiet note under the name, on the first page alone, where it covers only the greeting. It waits while anything else is open */
+.pin_{position:fixed;z-index:20;right:max(1.2rem,var(--sr,1.2rem));left:max(1.2rem,var(--sl,1.2rem));max-width:44rem;margin:0 auto;top:calc(var(--top,0px) + 5.8rem);pointer-events:auto;display:grid;grid-template-columns:4.4rem 1fr auto 4.4rem;align-items:center;gap:0 1rem;padding:.9rem .9rem .9rem .2rem;border-radius:2.2rem;background:var(--solid);color:var(--ink);box-shadow:0 1.4rem 4rem #0007,inset 0 0 0 1px var(--line);opacity:0;transform:translateY(-1.2rem);transition:opacity .2s,transform .28s cubic-bezier(.23,1,.32,1)}
+.pin_.in{opacity:1;transform:none}
+.pin_>i{display:grid;place-items:center;width:4.4rem;height:4.4rem;border-radius:1.3rem;background:var(--ink);color:var(--on)}.pin_>i svg{width:2.4rem;height:2.4rem}
+.pin_ b,.pin_ small{display:block}.pin_ b{font-size:1.6rem;line-height:1.45}.pin_ small{font-size:1.3rem;line-height:1.45;opacity:.78}
+.pin_ button{height:4.4rem;transition:transform .16s cubic-bezier(.23,1,.32,1)}.pin_ button:active{transform:scale(.97)}
+.pin_ .go_{padding:0 1.5rem .3rem;border-radius:9rem;background:var(--ink);color:var(--on);font-weight:700;font-size:1.5rem;white-space:nowrap}.pin_ .no_{display:grid;place-items:center;width:4.4rem}.pin_ .no_ svg{width:1.8rem;height:1.8rem}
+body[data-d=b] .pin_{border-radius:.8rem}body[data-d=b] .pin_ :is(i,.go_){border-radius:.5rem}
+body:has(.sheet,.look,.slip,.tip_) .pin_,body:not(:has(.v[data-s=now])) .pin_{opacity:0;visibility:hidden;transition:none}
+.ph .stay_ .take{width:100%}
+.ph .stay_ li{padding:.6rem 0;align-items:flex-start}.ph .stay_ li i{margin-top:.1rem}
 
 /* the other three looks on a telephone. phone.css gives the frame and the measures; here is the clothing of each, as on the computer */
 .wl_{position:absolute;inset:0;display:block;overflow:hidden;pointer-events:none}.hn_[data-d=a] .wl_{display:none}
