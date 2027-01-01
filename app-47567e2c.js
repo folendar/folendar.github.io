@@ -1932,7 +1932,7 @@ const Pin = (() => { const K = "folendar-pin", DAY = 864e5, fades = PHONE && Own
 // It only reads: nothing of him is in that request. The page of the site needs none of this, it is always the newest
 const Feed = (() => {
   /* DATED: when the dates inside this page were written, by v2/stamp.py. APP: the number of the program this page is in */
-  const DATED = 1798804134, APP = 13, FORM = 1, KEEP_ = "folendar-dates", HUSH = "folendar-newer", SITE = "https://folendar.github.io/", D = window.DESK || null, away = location.protocol === "file:" || !!D; let now = DATED, app = 0;
+  const DATED = 1798804134, APP = 14, FORM = 1, KEEP_ = "folendar-dates", HUSH = "folendar-newer", SITE = "https://folendar.github.io/", D = window.DESK || null, away = location.protocol === "file:" || !!D; let now = DATED, app = 0;
   const okay = p => !!p && p.form === FORM && Number.isFinite(p.v) && Array.isArray(p.items) && p.items.length > 20 && p.items.length < 2000 && !!p.facts && typeof p.facts === "object" && p.items.every(e => Number.isInteger(e.id) && e.id > 0 && e.id < 1000 && typeof e.name === "string" && typeof e.dates === "string" && Array.isArray(e.fields) && e.fields.length && e.fields.every(f => FIELDS.some(x => x[0] === f)) && REGIONS.some(x => x[0] === e.region) && Number.isInteger(e.mon) && (!e.link || /^https?:\/\//.test(e.link)));
   /* the list as it is now: what changed is told anew, what is new comes in with its own pictures, what left goes, unless he said yes to it. What he took from the search himself is never touched. It answers how many are new */
   function take(p) { if (!okay(p) || p.v <= now) return -1; now = p.v; const L = new Set(p.items.map(e => e.id)); let n = 0;
