@@ -597,4 +597,4 @@ body:has(.sheet,.look,.slip,.tip_) .pin_,body:not(:has(.v[data-s=now])) .pin_{op
 /* once the page has moved, the bar has ground of its own: the name is read over anything that passes under it */
 .hn_:is([data-d=p],[data-d=c]) .hb_::after{content:"";position:absolute;inset:0 0 -2.6rem;z-index:-1;pointer-events:none;opacity:0;transition:opacity .2s;background:linear-gradient(var(--veil) 58%,#0000)}
 .hn_[data-d=p]{--veil:#0e2a2ef5}.hn_[data-d=p][data-t=light]{--veil:#fbf7eefa}.hn_[data-d=c]{--veil:#17110bf2}.hn_.dn .hb_::after{opacity:1}
-.ph .hi.sm{text-wrap:balance}
+.ph .hi.sm p{text-wrap:balance}
