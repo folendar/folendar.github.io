@@ -471,6 +471,8 @@ body[data-d=b] .pin_{border-radius:.8rem}body[data-d=b] .pin_ :is(i,.go_){border
 body:has(.sheet,.look,.slip,.tip_) .pin_,body:not(:has(.v[data-s=now])) .pin_{opacity:0;visibility:hidden;transition:none}
 .ph .stay_ .take{width:100%}
 .ph .stay_ li{padding:.6rem 0;align-items:flex-start}.ph .stay_ li i{margin-top:.1rem}
+.ph .tip_:not(.dn_){left:1.2rem!important;right:1.2rem;text-align:center}
+.ph .hd_ p{text-wrap:balance}
 
 /* the other three looks on a telephone. phone.css gives the frame and the measures; here is the clothing of each, as on the computer */
 .wl_{position:absolute;inset:0;display:block;overflow:hidden;pointer-events:none}.hn_[data-d=a] .wl_{display:none}
@@ -592,3 +594,7 @@ body:has(.sheet,.look,.slip,.tip_) .pin_,body:not(:has(.v[data-s=now])) .pin_{op
 .hn_ :is(.bn_,.bd_b) .sm_ small{font-size:1.5em;top:.75em;left:.55em}.hn_ .al_ .sm_ small{font-size:1.12em}.hn_ .mp_ small{font-size:1.25rem}
 .hn_[data-d=b] .sp_{border-radius:9rem!important;opacity:.42}.hn_[data-d=c] .sp_{border-radius:1.3rem!important}.hn_[data-d=p] .sp_{border-radius:1.4rem!important}.ph .sc5 button{flex:1 1 0;min-width:0}.hn_ .hd_ [data-do=ev]{padding-block:.5rem;margin-block:-.5rem}
 .ph body[data-d=b] .rate .two{background:#fff}
+/* once the page has moved, the bar has ground of its own: the name is read over anything that passes under it */
+.hn_:is([data-d=p],[data-d=c]) .hb_::after{content:"";position:absolute;inset:0 0 -2.6rem;z-index:-1;pointer-events:none;opacity:0;transition:opacity .2s;background:linear-gradient(var(--veil) 58%,#0000)}
+.hn_[data-d=p]{--veil:#0e2a2ef5}.hn_[data-d=p][data-t=light]{--veil:#fbf7eefa}.hn_[data-d=c]{--veil:#17110bf2}.hn_.dn .hb_::after{opacity:1}
+.ph .hi.sm{text-wrap:balance}
